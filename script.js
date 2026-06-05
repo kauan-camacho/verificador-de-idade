@@ -61,6 +61,7 @@ function verificar(){
             }
         }
         res.style.textAlign = 'center'
+        res.style.color = 'black'
         res.innerHTML = `<p>Detectamos como <strong>${idadeg}</strong> com gênero <strong>${genero}</strong> <br> e com idade <strong>${idade} anos</strong></p>`
         res.appendChild(img)
     }

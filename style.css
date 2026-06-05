@@ -1,0 +1,122 @@
+body {
+    background: linear-gradient(187deg,rgba(232, 144, 182, 1) 0%, rgba(115, 155, 235, 1) 71%);
+    background-repeat: no-repeat;
+    font: normal 18px Arial;
+    height: 120vh;
+}
+
+header {
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.425);
+    font-weight: bolder;
+    font-size: 50px;
+}
+
+section {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.315);
+}
+
+img {
+    padding: 12px;
+    width: 250px;
+    height: 250px;
+}
+
+div strong {
+    font-weight: bold;
+    font-size: 20px;
+    color: #3d3d3d;
+}
+
+div#res {
+    text-align: center;
+    color: #7a7a7a9d;
+}
+
+.paragrafo {
+    padding-left: 50px;
+}
+
+label#mas {
+    color: #7b9fe8;
+    font-weight: bold;
+}
+
+input#mas[type="radio"] {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #7b9fe8;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+label#fem {
+    color: #e890b6;
+    font-weight: bold;
+}
+
+input#fem[type="radio"] {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #e890b6;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+#button {
+    width: 500px;
+    height: 50px;
+    background: linear-gradient(90deg,rgba(232, 144, 182, 1) 0%, rgba(123, 159, 232, 1) 100%);
+    border: none;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.432);
+    color: white;
+    font-weight: bolder;
+    font-size: 18px;
+}
+
+#txtano {
+    width: 150px;
+    height: 20px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    background-clip: padding-box, border-box;
+    background-origin: padding-box, border-box;
+    background-image: 
+        linear-gradient(#ffffff, #ffffff), 
+        linear-gradient(to right, #7b9fe8, #e890b6);
+    color:#7a7a7a ;
+}
+
+
+#txtano::placeholder{
+    color: #9e96997a;
+}
+
+input[type="radio"]:checked {
+    background: radial-gradient(circle,
+        #ff4fd9c7 0%,
+        #ff4fd993 35%,
+        #4f7eff6c 70%,
+        #4f7eff7a 100%);
+    border-color: #4f7eff46;
+}
+
+footer {
+    color: white;
+    text-align: center;
+}

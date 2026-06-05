@@ -12,17 +12,17 @@
     </header>
     <section>
         <div>
-            <p>Ano de nascimento:
-                <input type="number" name="txtano" id="txtano" min="0">
+            <p class="paragrafo"><strong>Ano de nascimento:</strong>
+                <input type="number" name="txtano" id="txtano" placeholder="digite seu ano aqui..." min="0">
             </p>
-            <p>Sexo:
+            <p class="paragrafo"><strong>Sexo:</strong>
                 <input type="radio" name="radsex" id="mas" checked>
-                <label for="mas">Masculino</label>
+                <label id="mas" for="mas">Masculino &male;</label>
                 <input type="radio" name="radsex" id="fem">
-                <label for="fem">Feminino</label>
+                <label id="fem" for="fem">Feminino &female;</label>
             </p>
             <p>
-               <input type="button" value="verificar" onclick="verificar()"> 
+               <input id="button" type="button" value="verificar" onclick="verificar()"> 
             </p>
         </div>
         <div id="res">
